@@ -1,6 +1,6 @@
-# CI/CD Tools and Practices Final Project Template
+# CI/CD Tools and Practices Final Project
 
-This repository contains the template to be used for the Final Project for the Coursera course **CI/CD Tools and Practices**.
+This repository contains my final project for the Coursera CI/CD Tools and Practices course by IBM.
 
 ## Usage
 
